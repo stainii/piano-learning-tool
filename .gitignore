@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+target/
+
+# Scores are often copyrighted: keep them local
+/scores/
+*.mxl
+*.musicxml
